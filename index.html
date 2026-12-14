@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robert Kiyosaki on Billionaire Mindset | The 1% Club Show Ep 6</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for clean icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#040b1a',
+                        deepNavy: '#07142b',
+                        oceanBlue: '#0c234a',
+                        royalBlue: '#12356b',
+                        goldAccent: '#f5b041',
+                        cyanAccent: '#38bdf8',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-[#030816] via-[#091c3e] to-[#0d2b5e] text-slate-100 font-sans antialiased min-h-screen selection:bg-amber-400/30 selection:text-amber-200">
+
+    <!-- Top Reading Progress Bar -->
+    <div class="fixed top-0 left-0 w-full h-1 z-50 bg-slate-900/80">
+        <div id="readingProgress" class="h-full bg-gradient-to-r from-cyan-400 via-blue-400 to-amber-400 w-0 transition-all duration-150"></div>
+    </div>
+
+    <!-- Sticky Header Navigation -->
+    <header class="sticky top-0 z-40 backdrop-blur-xl bg-[#050f24]/85 border-b border-blue-400/15 shadow-lg shadow-black/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            <!-- Brand / Episode Badge -->
+            <div class="flex items-center gap-3 min-w-0">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-slate-950 font-display font-extrabold text-sm shadow-md shadow-amber-500/20 shrink-0">
+                    1%
+                </div>
+                <div class="truncate">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-cyan-400">The 1% Club Show • Ep 6</p>
+                    <h1 class="text-sm sm:text-base font-display font-bold text-white truncate">Robert Kiyosaki: Billionaire Mindset</h1>
+                </div>
+            </div>
+
+            <!-- Controls: Font Size Toggle, Copy Summary, Watch Video -->
+            <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                <!-- Font Size Toggle -->
+                <button id="fontSizeToggle" onclick="toggleFontSize()" title="Toggle Reading Text Size" class="px-3 py-2 rounded-xl bg-blue-950/80 hover:bg-blue-900 border border-blue-400/25 text-xs sm:text-sm font-medium text-blue-100 flex items-center gap-1.5 transition cursor-pointer">
+                    <i class="fa-solid fa-text-height text-cyan-400"></i>
+                    <span id="fontSizeLabel" class="hidden sm:inline">Standard Text</span>
+                </button>
+
+                <!-- Copy Full Notes Button -->
+                <button onclick="copyNotesToClipboard()" class="px-3 py-2 rounded-xl bg-blue-950/80 hover:bg-blue-900 border border-blue-400/25 text-xs sm:text-sm font-medium text-blue-100 flex items-center gap-1.5 transition cursor-pointer">
+                    <i class="fa-regular fa-copy text-amber-400"></i>
+                    <span class="hidden md:inline">Copy Notes</span>
+                </button>
+
+                <!-- Watch on YouTube CTA -->
+                <a href="https://www.youtube.com/watch?v=zHt5Mdr0QFk" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-300 text-slate-950 font-semibold text-xs sm:text-sm flex items-center gap-2 shadow-md shadow-amber-500/20 transition">
+                    <i class="fa-brands fa-youtube text-base"></i>
+                    <span>Watch Episode</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Toast Notification Container (Replaces alert()) -->
+    <div id="toastNotification" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="px-5 py-3 rounded-2xl bg-slate-900/95 border border-cyan-400/40 text-white text-sm font-medium shadow-2xl flex items-center gap-2.5 backdrop-blur-md">
+            <i class="fa-solid fa-circle-check text-emerald-400"></i>
+            <span id="toastMessage">Action completed</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-blue-400/15 bg-gradient-to-b from-[#071633]/70 to-transparent">
+        <!-- Decorative Ambient Glows -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-blue-500/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-12 right-0 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 relative z-10">
+            <div class="flex flex-wrap items-center gap-2.5 mb-4">
+                <span class="px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-semibold tracking-wide">
+                    <i class="fa-solid fa-tag mr-1.5"></i>Business/Finance
+                </span>
+                <span class="px-3 py-1 rounded-full bg-cyan-400/15 border border-cyan-400/30 text-cyan-300 text-xs font-semibold tracking-wide">
+                    <i class="fa-regular fa-clock mr-1.5"></i>1 Hour 08 Min Breakdown
+                </span>
+                <span class="px-3 py-1 rounded-full bg-blue-400/15 border border-blue-400/30 text-blue-200 text-xs font-medium">
+                    25 Structured Chapters
+                </span>
+            </div>
+
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight max-w-4xl">
+                1 Hour with <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-400 to-cyan-300">Robert Kiyosaki</span> (Rich Dad Poor Dad) on Billionaire Mindset
+            </h2>
+            <p class="mt-4 text-base sm:text-lg text-blue-100/85 max-w-3xl leading-relaxed">
+                Comprehensive, timestamped insights from <span class="text-white font-medium">The 1% Club Show (Episode 6)</span> covering financial education, the Cash Flow Quadrant, gold, silver, Bitcoin, real estate debt strategies, and global macroeconomic shifts.
+            </p>
+
+            <!-- Quick Key Pillars Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+                <div class="p-4 rounded-2xl bg-[#0a1d42]/75 border border-blue-400/20 backdrop-blur-md">
+                    <div class="flex items-center gap-2.5 text-amber-400 font-semibold text-sm mb-1">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                        <span>Core Foundation</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-blue-100/80 leading-relaxed">Ethics, morals, and legality always supersede financial gain.</p>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-[#0a1d42]/75 border border-blue-400/20 backdrop-blur-md">
+                    <div class="flex items-center gap-2.5 text-cyan-400 font-semibold text-sm mb-1">
+                        <i class="fa-solid fa-coins"></i>
+                        <span>Real Money & Hedges</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-blue-100/80 leading-relaxed">Gold, silver, and Bitcoin ("people's money") vs. fiat currency.</p>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-[#0a1d42]/75 border border-blue-400/20 backdrop-blur-md">
+                    <div class="flex items-center gap-2.5 text-emerald-400 font-semibold text-sm mb-1">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <span>Assets vs. Liabilities</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-blue-100/80 leading-relaxed">Assets put money in your pocket; primary homes take money out.</p>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-[#0a1d42]/75 border border-blue-400/20 backdrop-blur-md">
+                    <div class="flex items-center gap-2.5 text-purple-300 font-semibold text-sm mb-1">
+                        <i class="fa-solid fa-table-cells-large"></i>
+                        <span>Cash Flow Quadrant</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-blue-100/80 leading-relaxed">Transition from E &amp; S (high taxes) to B &amp; I (leverage &amp; systems).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Category Filter Bar -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-2">
+        <div class="p-4 sm:p-5 rounded-2xl bg-[#081736]/85 border border-blue-400/20 backdrop-blur-xl shadow-xl">
+            <div class="flex flex-col lg:flex-row gap-4 justify-between items-stretch lg:items-center">
+                <!-- Live Search Input -->
+                <div class="relative flex-1">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-cyan-400/80"></i>
+                    <input
+                        type="text"
+                        id="searchInput"
+                        oninput="filterContent()"
+                        placeholder="Search topics, keywords (e.g., Bitcoin, BRICS, Monopoly, taxes, gold, quadrant)..."
+                        class="w-full pl-11 pr-10 py-3 rounded-xl bg-[#040d21] border border-blue-400/25 text-white placeholder-blue-300/50 focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/20 text-sm sm:text-base transition"
+                    >
+                    <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-blue-300 hover:text-white p-1.5 cursor-pointer" title="Clear search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <!-- Category Filter Pills -->
+                <div class="flex flex-wrap gap-2" id="categoryFilters">
+                    <button onclick="setCategory('all')" data-cat="all" class="cat-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-cyan-500 text-slate-950 shadow-sm transition cursor-pointer">
+                        All Topics (25)
+                    </button>
+                    <button onclick="setCategory('mindset')" data-cat="mindset" class="cat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-blue-950/80 text-blue-200 hover:bg-blue-900 border border-blue-400/20 transition cursor-pointer">
+                        Mindset &amp; Education
+                    </button>
+                    <button onclick="setCategory('macro')" data-cat="macro" class="cat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-blue-950/80 text-blue-200 hover:bg-blue-900 border border-blue-400/20 transition cursor-pointer">
+                        Global Macro &amp; Geopolitics
+                    </button>
+                    <button onclick="setCategory('investing')" data-cat="investing" class="cat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-blue-950/80 text-blue-200 hover:bg-blue-900 border border-blue-400/20 transition cursor-pointer">
+                        Investing &amp; Assets
+                    </button>
+                    <button onclick="setCategory('business')" data-cat="business" class="cat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-blue-950/80 text-blue-200 hover:bg-blue-900 border border-blue-400/20 transition cursor-pointer">
+                        Business &amp; Cash Flow
+                    </button>
+                </div>
+            </div>
+            <div class="mt-3 flex items-center justify-between text-xs text-blue-300/75">
+                <span id="resultsCount">Showing all 25 chapters</span>
+                <span class="hidden sm:inline">Click any timestamp badge to jump directly to that moment on YouTube</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Layout: Sidebar TOC + Readable Cards -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="flex flex-col lg:flex-row gap-8 items-start">
+
+            <!-- Sticky Sidebar Table of Contents (Desktop) -->
+            <aside class="hidden lg:block w-80 shrink-0 sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto pr-2 custom-scrollbar">
+                <div class="p-4 rounded-2xl bg-[#071532]/85 border border-blue-400/20 backdrop-blur-xl">
+                    <div class="flex items-center justify-between pb-3 mb-3 border-b border-blue-400/15">
+                        <h3 class="font-display font-bold text-sm uppercase tracking-wider text-amber-400">
+                            <i class="fa-solid fa-list-ul mr-2"></i>Table of Contents
+                        </h3>
+                        <span class="text-xs text-blue-300/70">00:00 – 01:07</span>
+                    </div>
+                    <nav id="sidebarToc" class="space-y-1 text-xs">
+                        <!-- Dynamically populated by JS -->
+                    </nav>
+                </div>
+            </aside>
+
+            <!-- Mobile Collapsible Table of Contents -->
+            <div class="w-full lg:hidden">
+                <details class="rounded-2xl bg-[#071532]/90 border border-blue-400/20 overflow-hidden">
+                    <summary class="px-4 py-3.5 font-display font-bold text-sm text-amber-400 flex items-center justify-between cursor-pointer select-none">
+                        <span><i class="fa-solid fa-list-ul mr-2"></i>Jump to Chapter (25 Sections)</span>
+                        <i class="fa-solid fa-chevron-down text-xs text-blue-300"></i>
+                    </summary>
+                    <nav id="mobileToc" class="px-4 pb-4 pt-2 space-y-1.5 border-t border-blue-400/15 max-h-72 overflow-y-auto text-xs">
+                        <!-- Dynamically populated by JS -->
+                    </nav>
+                </details>
+            </div>
+
+            <!-- Right Column: Interactive Quadrant Widget + All 25 Readable Chapter Sections -->
+            <div class="flex-1 min-w-0 w-full space-y-6">
+
+                <!-- Interactive Cash Flow Quadrant Visual Breakdown -->
+                <div id="quadrantWidget" class="p-6 sm:p-7 rounded-2xl bg-gradient-to-br from-[#0b2149]/90 to-[#071532]/95 border border-amber-400/30 shadow-xl">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Interactive Framework</span>
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-white mt-0.5">The Cash Flow Quadrant (E-S-B-I)</h3>
+                        </div>
+                        <a href="https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2476s" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/30 text-amber-300 text-xs font-semibold flex items-center gap-1.5 transition">
+                            <i class="fa-solid fa-play text-[10px]"></i> 00:41:16
+                        </a>
+                    </div>
+                    <p class="text-sm text-blue-100/80 mb-5 leading-relaxed">
+                        Click each quadrant below to inspect how different groups earn income, handle taxes, and approach leverage according to Kiyosaki's framework:
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <!-- E Quadrant -->
+                        <button onclick="selectQuadrant('E')" id="quad-E" class="quad-card text-left p-4 rounded-xl bg-[#051026]/90 border-2 border-cyan-400 transition cursor-pointer">
+                            <div class="flex items-center justify-between mb-1.5">
+                                <span class="w-8 h-8 rounded-lg bg-blue-500/20 text-cyan-300 font-display font-extrabold flex items-center justify-center">E</span>
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-rose-500/20 text-rose-300">Higher Tax Burden</span>
+                            </div>
+                            <h4 class="font-display font-bold text-white text-base">Employee</h4>
+                            <p class="text-xs text-blue-200/75 mt-1">Works for fiat currency, prioritizes job security, and invests in traditional pensions/stocks.</p>
+                        </button>
+
+                        <!-- B Quadrant -->
+                        <button onclick="selectQuadrant('B')" id="quad-B" class="quad-card text-left p-4 rounded-xl bg-[#051026]/90 border border-blue-400/20 hover:border-amber-400/60 transition cursor-pointer">
+                            <div class="flex items-center justify-between mb-1.5">
+                                <span class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-300 font-display font-extrabold flex items-center justify-center">B</span>
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300">Tax Breaks &amp; Leverage</span>
+                            </div>
+                            <h4 class="font-display font-bold text-white text-base">Business Owner</h4>
+                            <p class="text-xs text-blue-200/75 mt-1">Structures deals, assembles management teams, and builds systems that generate cash flow.</p>
+                        </button>
+
+                        <!-- S Quadrant -->
+                        <button onclick="selectQuadrant('S')" id="quad-S" class="quad-card text-left p-4 rounded-xl bg-[#051026]/90 border border-blue-400/20 hover:border-cyan-400/60 transition cursor-pointer">
+                            <div class="flex items-center justify-between mb-1.5">
+                                <span class="w-8 h-8 rounded-lg bg-blue-500/20 text-cyan-300 font-display font-extrabold flex items-center justify-center">S</span>
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-rose-500/20 text-rose-300">Higher Tax Burden</span>
+                            </div>
+                            <h4 class="font-display font-bold text-white text-base">Self-Employed</h4>
+                            <p class="text-xs text-blue-200/75 mt-1">Owns a job rather than a scalable system; faces heavy taxation without corporate leverage.</p>
+                        </button>
+
+                        <!-- I Quadrant -->
+                        <button onclick="selectQuadrant('I')" id="quad-I" class="quad-card text-left p-4 rounded-xl bg-[#051026]/90 border border-blue-400/20 hover:border-amber-400/60 transition cursor-pointer">
+                            <div class="flex items-center justify-between mb-1.5">
+                                <span class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-300 font-display font-extrabold flex items-center justify-center">I</span>
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300">Debt &amp; Cash Flow</span>
+                            </div>
+                            <h4 class="font-display font-bold text-white text-base">Investor</h4>
+                            <p class="text-xs text-blue-200/75 mt-1">Uses debt strategically to acquire income-generating real estate, gold, silver, and businesses.</p>
+                        </button>
+                    </div>
+
+                    <!-- Dynamic Quadrant Detail Box -->
+                    <div id="quadrantDetail" class="mt-4 p-4 rounded-xl bg-blue-950/70 border border-cyan-400/25 text-sm text-blue-100 leading-relaxed">
+                        <strong class="text-cyan-300">Employee (E):</strong> Conditioned by traditional schooling to seek good grades, work for a paycheck in fiat currency, pay taxes first, and place savings into standard stock markets and pension funds.
+                    </div>
+                </div>
+
+                <!-- Dynamic Sections Container -->
+                <div id="sectionsContainer" class="space-y-6">
+                    <!-- All 25 sections rendered cleanly via JavaScript -->
+                </div>
+
+                <!-- Empty Search State -->
+                <div id="emptyState" class="hidden p-12 rounded-2xl bg-[#071532]/85 border border-blue-400/20 text-center">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-900/60 text-cyan-400 flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white">No matching notes found</h3>
+                    <p class="text-sm text-blue-200/75 mt-2 max-w-md mx-auto">
+                        Try adjusting your search keywords or switching back to "All Topics" to view the complete episode breakdown.
+                    </p>
+                    <button onclick="resetFilters()" class="mt-5 px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition cursor-pointer">
+                        Reset Filters
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer & Source Attribution -->
+    <footer class="mt-16 border-t border-blue-400/15 bg-[#030917]/90">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-blue-200/70">
+            <div>
+                <p class="font-display font-bold text-white">1 Hour with Robert Kiyosaki (Rich Dad Poor Dad) on Billionaire Mindset</p>
+                <p class="text-xs mt-1">The 1% Club Show • Episode 6 • Category: Business/Finance</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="https://www.youtube.com/watch?v=zHt5Mdr0QFk" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:text-amber-300 font-medium flex items-center gap-1.5 transition">
+                    <i class="fa-brands fa-youtube"></i>
+                    <span>Original YouTube Source</span>
+                </a>
+                <button onclick="scrollToTop()" class="px-3.5 py-2 rounded-xl bg-blue-950 hover:bg-blue-900 border border-blue-400/25 text-blue-100 text-xs font-medium flex items-center gap-1.5 transition cursor-pointer">
+                    <i class="fa-solid fa-arrow-up"></i>
+                    <span>Back to Top</span>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Back-to-Top Button -->
+    <button id="floatingTopBtn" onclick="scrollToTop()" title="Back to Top" class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-amber-400 hover:bg-amber-300 text-slate-950 shadow-lg shadow-amber-500/25 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 cursor-pointer">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Complete Structured Data & Application Logic -->
+    <script>
+        // Complete, faithful dataset of all 25 sections and every bullet point from the source document
+        const episodeSections = [
+            {
+                id: "sec-1",
+                number: 1,
+                title: "Core Principles and Global Outlook",
+                timestamp: "00:00:00",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=0s",
+                category: "macro",
+                categoryLabel: "Global Macro & Geopolitics",
+                bullets: [
+                    {
+                        text: "Prioritizing ethics, morals, and legality is more important than financial gain",
+                        time: "00:00:20",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=20s"
+                    },
+                    {
+                        text: "The current global landscape is characterized by geopolitical tension between Russia, China, and United States, with India positioned in between",
+                        time: "00:00:27",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=27s"
+                    }
+                ]
+            },
+            {
+                id: "sec-2",
+                number: 2,
+                title: "Childhood Influences and Financial Education",
+                timestamp: "00:02:28",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=148s",
+                category: "mindset",
+                categoryLabel: "Mindset & Education",
+                bullets: [
+                    {
+                        text: "Growing up in Hawaii, a young Robert Kiyosaki observed a wealth disparity between white students and Asian students, leading him to question the role of formal schooling in financial success",
+                        time: "00:02:28",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=148s"
+                    },
+                    {
+                        text: "Teachers and his \"poor dad\"—who was a professor—advocated for traditional employment and warned that the love of money was evil, which Kiyosaki viewed as a deterrent to wealth creation",
+                        time: "00:03:16",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=196s"
+                    },
+                    {
+                        text: "His \"rich dad,\" an entrepreneur, taught him that employees work for money, whereas entrepreneurs must understand how money works",
+                        time: "00:04:25",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=265s"
+                    }
+                ]
+            },
+            {
+                id: "sec-3",
+                number: 3,
+                title: "Lessons from the Rich Dad",
+                timestamp: "00:05:14",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=314s",
+                category: "mindset",
+                categoryLabel: "Mindset & Education",
+                bullets: [
+                    {
+                        text: "To avoid developing an employee mindset, the rich dad required Kiyosaki to work for free, emphasizing that working for currency like the rupee, peso, or yen keeps people poor",
+                        time: "00:05:22",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=322s"
+                    },
+                    {
+                        text: "The rich dad used the game of Monopoly to teach real-world financial strategies, specifically the importance of trading up from green houses to red hotels using debt",
+                        time: "00:06:04",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=364s"
+                    },
+                    {
+                        text: "These lessons contradicted traditional academic advice, which typically warns against debt and prioritizes obtaining good grades to secure a job",
+                        time: "00:07:17",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=437s"
+                    }
+                ]
+            },
+            {
+                id: "sec-4",
+                number: 4,
+                title: "Critique of Academic and Financial Institutions",
+                timestamp: "00:07:32",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=452s",
+                category: "mindset",
+                categoryLabel: "Mindset & Education",
+                bullets: [
+                    {
+                        text: "Kiyosaki expresses distrust toward academic institutions like Harvard and Yale, arguing that many professors and high-level officials lack practical financial wisdom",
+                        time: "00:07:32",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=452s"
+                    },
+                    {
+                        text: "He cites the 2008 financial crisis and the actions of former Federal Reserve Chair Ben Bernanke as evidence that institutional leaders often prioritize bailing out the wealthy at the expense of the middle class and the poor",
+                        time: "00:07:39",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=459s"
+                    }
+                ]
+            },
+            {
+                id: "sec-5",
+                number: 5,
+                title: "Global Economic Shifts",
+                timestamp: "00:08:23",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=503s",
+                category: "macro",
+                categoryLabel: "Global Macro & Geopolitics",
+                bullets: [
+                    {
+                        text: "The world is currently experiencing a significant historical transition characterized by a geopolitical divide between the West, representing approximately 1.2 billion people, and the BRICS nations (Brazil, Russia, India, China, and South Africa), which control about 3.8 billion people",
+                        time: "00:08:34",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=514s"
+                    },
+                    {
+                        text: "There is a potential for United States dollar to collapse if China decides to peg the yuan to gold, a move that would challenge the dollar's status as a global reserve currency",
+                        time: "00:12:05",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=725s"
+                    },
+                    {
+                        text: "Excessive cash printing by the U.S. over the last few years is expected to lead to hyperinflation and potential conflict",
+                        time: "00:12:19",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=739s"
+                    }
+                ]
+            },
+            {
+                id: "sec-6",
+                number: 6,
+                title: "Perspectives on Capital and Policy",
+                timestamp: "00:09:34",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=574s",
+                category: "macro",
+                categoryLabel: "Global Macro & Geopolitics",
+                bullets: [
+                    {
+                        text: "Educational systems are criticized for promoting Marxist ideologies, which are defined here as a focus on taxation, whereas the capitalist approach emphasizes the use of debt and the avoidance of taxes",
+                        time: "00:09:34",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=574s"
+                    },
+                    {
+                        text: "U.S. energy policy, specifically the cancellation of the Keystone Pipeline, is cited as a primary driver for the rise in oil prices from $30 to $130 per barrel, which is described as a strategy that harms the middle class",
+                        time: "00:10:33",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=633s"
+                    },
+                    {
+                        text: "The current U.S. administration is characterized as being under the influence of former Barack Obama, with policies that are described as damaging to the global economy",
+                        time: "00:10:10",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=610s"
+                    }
+                ]
+            },
+            {
+                id: "sec-7",
+                number: 7,
+                title: "Investment Strategy and Commodities",
+                timestamp: "00:13:20",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=800s",
+                category: "investing",
+                categoryLabel: "Investing & Assets",
+                bullets: [
+                    {
+                        text: "Gold and silver are advocated as \"real money\" and essential assets to hold, particularly as United States economy slides into a depression",
+                        time: "00:13:20",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=800s"
+                    },
+                    {
+                        text: "Capitalists utilize debt to acquire real estate and assets while legally avoiding taxes, contrasting this with the practice of saving paper currency",
+                        time: "00:14:27",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=867s"
+                    },
+                    {
+                        text: "Personal ownership of gold and silver mines is presented as a hedge that increases in value when the dollar loses its strength",
+                        time: "00:13:53",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=833s"
+                    }
+                ]
+            },
+            {
+                id: "sec-8",
+                number: 8,
+                title: "Education and Global Talent",
+                timestamp: "00:15:27",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=927s",
+                category: "mindset",
+                categoryLabel: "Mindset & Education",
+                bullets: [
+                    {
+                        text: "The most valuable asset for an individual is their own intellect, and there is a preference for learning from podcasts and experienced investors over traditional college professors",
+                        time: "00:15:27",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=927s"
+                    },
+                    {
+                        text: "India is noted for its peaceful population and significant contributions to technology and space exploration, with a high representation of Indian professionals in global leadership roles",
+                        time: "00:12:38",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=758s"
+                    },
+                    {
+                        text: "Financial strategies often involve borrowing from nations with high savings rates, such as Japan, where citizens are described as hardworking but financially conservative",
+                        time: "00:17:31",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1051s"
+                    }
+                ]
+            },
+            {
+                id: "sec-9",
+                number: 9,
+                title: "Generational Wealth and Financial Education",
+                timestamp: "00:18:18",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1098s",
+                category: "mindset",
+                categoryLabel: "Mindset & Education",
+                bullets: [
+                    {
+                        text: "Many individuals, including high earners and lottery winners, struggle to maintain wealth because schools teach how to earn money but fail to teach how to manage it",
+                        time: "00:18:18",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1098s"
+                    },
+                    {
+                        text: "Generational wealth often dissipates by the third generation because families frequently pass on money rather than the knowledge required to sustain it",
+                        time: "00:19:32",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1172s"
+                    },
+                    {
+                        text: "The American stock market is heavily supported by pension funds, which rely on employees investing in stocks, bonds, and mutual funds",
+                        time: "00:20:11",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1211s"
+                    },
+                    {
+                        text: "Entrepreneurs often focus on acquiring assets like gold mines, real estate, and hotels, whereas employees are typically encouraged to save money and invest in traditional financial instruments",
+                        time: "00:20:50",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1250s"
+                    },
+                    {
+                        text: "Educational institutions are often managed by professionals who prioritize traditional employment, leading to a lack of instruction on entrepreneurial wealth-building strategies",
+                        time: "00:21:29",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1289s"
+                    }
+                ]
+            },
+            {
+                id: "sec-10",
+                number: 10,
+                title: "The American Dream and Urban Decline",
+                timestamp: "00:22:19",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1339s",
+                category: "macro",
+                categoryLabel: "Global Macro & Geopolitics",
+                bullets: [
+                    {
+                        text: "While many previously viewed United States as the primary land of opportunity, an increasing number of people are returning to India, perceiving greater potential there",
+                        time: "00:22:19",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1339s"
+                    },
+                    {
+                        text: "Slums are becoming increasingly prevalent across major American cities, including Portland, San Francisco, Washington, and New York",
+                        time: "00:23:03",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1383s"
+                    },
+                    {
+                        text: "In Portland, Oregon, property owners have faced challenges with tenants being unable to access buildings due to the presence of homeless encampments surrounding private real estate",
+                        time: "00:23:33",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1413s"
+                    },
+                    {
+                        text: "Urban development efforts in Mumbai and China have faced complications, such as individuals renting out government-provided housing while remaining in slums, or developers failing to complete high-rise projects after collecting funds",
+                        time: "00:24:18",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1458s"
+                    }
+                ]
+            },
+            {
+                id: "sec-11",
+                number: 11,
+                title: "Cryptocurrency and Investment Strategy",
+                timestamp: "00:24:56",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1496s",
+                category: "investing",
+                categoryLabel: "Investing & Assets",
+                bullets: [
+                    {
+                        text: "Bitcoin is viewed as a hedge against economic crises, with the potential to reach a value of one million dollars during a major market collapse",
+                        time: "00:25:08",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1508s"
+                    },
+                    {
+                        text: "An investment strategy involving the accumulation of 60 Bitcoins was executed by monitoring market cycles and utilizing fundamental and technical analysis rather than selling during price fluctuations",
+                        time: "00:25:29",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1529s"
+                    },
+                    {
+                        text: "While Bitcoin is valued for its blockchain integrity, there is concern that the introduction of Central Bank Digital Currencies (CBDCs) by governments could threaten the future of decentralized cryptocurrencies",
+                        time: "00:27:54",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1674s"
+                    },
+                    {
+                        text: "Gold is maintained as a primary asset alongside Bitcoin, which is characterized as \"people's money\" in contrast to government-issued fiat currency",
+                        time: "00:28:34",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1714s"
+                    }
+                ]
+            },
+            {
+                id: "sec-12",
+                number: 12,
+                title: "Inflation, Debt, and Economic Systems",
+                timestamp: "00:29:04",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1744s",
+                category: "macro",
+                categoryLabel: "Global Macro & Geopolitics",
+                bullets: [
+                    {
+                        text: "The global economic shift began in 1971 when United States removed the dollar from the gold standard, leading to the creation of the \"petrodollar\" and allowing for the unchecked printing of money",
+                        time: "00:29:28",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1768s"
+                    },
+                    {
+                        text: "The continuous printing of currency is identified as a primary driver of inflation, which reduces purchasing power and contributes to widespread economic hardship",
+                        time: "00:30:07",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1807s"
+                    },
+                    {
+                        text: "Modern fiat currency is described as a function of debt, meaning it only enters existence when money is borrowed",
+                        time: "00:31:00",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1860s"
+                    },
+                    {
+                        text: "The influx of capital into pension funds for the Baby Boomer generation contributed to significant growth in the stock, housing, and bond markets, but these systems are now viewed as unstable and potentially empty",
+                        time: "00:31:36",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1896s"
+                    }
+                ]
+            },
+            {
+                id: "sec-13",
+                number: 13,
+                title: "Wealth Inequality and Economic Philosophy",
+                timestamp: "00:32:34",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=1954s",
+                category: "mindset",
+                categoryLabel: "Mindset & Education",
+                bullets: [
+                    {
+                        text: "Income disparity is attributed to the Pareto principle, or the 80/20 rule, where a small percentage of the population controls the majority of wealth",
+                        time: "00:33:22",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2002s"
+                    },
+                    {
+                        text: "Traditional education systems are criticized for teaching individuals to work for fiat currency, pay taxes, and invest in standard stock markets, which is contrasted with an entrepreneurial approach focused on ownership",
+                        time: "00:33:45",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2025s"
+                    },
+                    {
+                        text: "The widening gap in global wealth distribution is presented as a long-standing historical trend rather than a new phenomenon",
+                        time: "00:33:22",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2002s"
+                    }
+                ]
+            },
+            {
+                id: "sec-14",
+                number: 14,
+                title: "Perspectives on Home Ownership and Debt",
+                timestamp: "00:34:08",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2048s",
+                category: "investing",
+                categoryLabel: "Investing & Assets",
+                bullets: [
+                    {
+                        text: "Purchasing a primary residence early in life can create a long-term financial burden, as many individuals take on 20- to 30-year loans that restrict their ability to take risks or pursue other opportunities",
+                        time: "00:34:33",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2073s"
+                    },
+                    {
+                        text: "An asset is defined as something that puts money into one's pocket, whereas a house that takes money out for expenses is a liability",
+                        time: "00:38:09",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2289s"
+                    },
+                    {
+                        text: "Debt can be used as a tool in capitalism to acquire income-generating properties while securing tax benefits, provided the individual understands the relevant laws and market conditions",
+                        time: "00:35:29",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2129s"
+                    },
+                    {
+                        text: "Because real estate laws and rental yields vary significantly by location, it is essential to consult with professionals and evaluate specific markets rather than assuming all property investments are inherently beneficial",
+                        time: "00:37:28",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2248s"
+                    }
+                ]
+            },
+            {
+                id: "sec-15",
+                number: 15,
+                title: "Prioritizing Life Pillars",
+                timestamp: "00:39:11",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2351s",
+                category: "mindset",
+                categoryLabel: "Mindset & Education",
+                bullets: [
+                    {
+                        text: "Money is considered the primary priority among the pillars of a happy life because it facilitates the management of health and relationships, whereas a lack of financial resources can negatively impact all areas of life",
+                        time: "00:39:49",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2389s"
+                    },
+                    {
+                        text: "Financial success allows for greater personal freedom and convenience, such as the ability to utilize private air travel to avoid the stresses of commercial airports",
+                        time: "00:40:15",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2415s"
+                    },
+                    {
+                        text: "Ethics, morals, and legality are regarded as more important than wealth, as it is possible to build financial success without resorting to lying, cheating, or stealing",
+                        time: "00:40:48",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2448s"
+                    }
+                ]
+            },
+            {
+                id: "sec-16",
+                number: 16,
+                title: "The Cash Flow Quadrant and Business Strategy",
+                timestamp: "00:41:16",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2476s",
+                category: "business",
+                categoryLabel: "Business & Cash Flow",
+                bullets: [
+                    {
+                        text: "The \"Cash Flow Quadrant\" categorizes individuals into four groups: Employees (E), Self-employed (S), Business owners (B), and Investors (I)",
+                        time: "00:41:46",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2506s"
+                    },
+                    {
+                        text: "Employees and self-employed individuals typically face higher tax burdens, while business owners and investors utilize strategies like debt and tax breaks to manage their finances",
+                        time: "00:41:56",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2516s"
+                    },
+                    {
+                        text: "Operating as a \"B\" and \"I\" involves structuring deals, assembling management teams, and securing financing to create systems that generate income without requiring constant personal oversight",
+                        time: "00:42:34",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2554s"
+                    },
+                    {
+                        text: "Wealth creation is described as a mindset focused on cash flow, where successful entrepreneurs continuously start new ventures rather than working for a traditional paycheck",
+                        time: "00:43:36",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2616s"
+                    }
+                ]
+            },
+            {
+                id: "sec-17",
+                number: 17,
+                title: "Financial Education and Market Opportunities",
+                timestamp: "00:44:25",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2665s",
+                category: "business",
+                categoryLabel: "Business & Cash Flow",
+                bullets: [
+                    {
+                        text: "Continuous self-education is essential for success, as traditional schooling often fails to teach financial literacy or the practical application of financial statements",
+                        time: "00:44:31",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2671s"
+                    },
+                    {
+                        text: "A personal financial statement serves as a primary tool for securing bank financing, which can be used to acquire assets like real estate during market downturns",
+                        time: "00:45:24",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2724s"
+                    },
+                    {
+                        text: "Market crashes are viewed as opportunities to acquire assets at reduced prices, provided one has the financial knowledge and capital to leverage the situation",
+                        time: "00:46:02",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2762s"
+                    }
+                ]
+            },
+            {
+                id: "sec-18",
+                number: 18,
+                title: "Mindset, Networking, and Choosing a Path",
+                timestamp: "00:46:43",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2803s",
+                category: "mindset",
+                categoryLabel: "Mindset & Education",
+                bullets: [
+                    {
+                        text: "Surrounding oneself with successful, like-minded individuals is a critical component of growth, as peer groups significantly influence one's perspective and opportunities",
+                        time: "00:46:51",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2811s"
+                    },
+                    {
+                        text: "Success requires identifying a specific \"game\" to play—such as entrepreneurship or capitalism—and committing to the skills and strategies required for that field",
+                        time: "00:47:45",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2865s"
+                    },
+                    {
+                        text: "Modern technology, such as a smartphone, provides global access to information and power, but its effectiveness depends entirely on the user's level of education and mental preparation",
+                        time: "00:48:19",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2899s"
+                    },
+                    {
+                        text: "Choosing a path toward financial freedom often involves distancing oneself from social circles that prioritize traditional academic credentials over practical financial results",
+                        time: "00:49:01",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=2941s"
+                    }
+                ]
+            },
+            {
+                id: "sec-19",
+                number: 19,
+                title: "Defining Personal Goals and Mindset",
+                timestamp: "00:50:44",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3044s",
+                category: "mindset",
+                categoryLabel: "Mindset & Education",
+                bullets: [
+                    {
+                        text: "Individuals must determine their specific life objectives, as the current global environment offers significant opportunities for those who take responsibility for their own success",
+                        time: "00:50:44",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3044s"
+                    },
+                    {
+                        text: "Many people are conditioned by the education system to follow a traditional path of working for others, paying taxes, and investing in the stock market, which often results in working primarily for the government, banks, and employers",
+                        time: "00:52:09",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3129s"
+                    },
+                    {
+                        text: "Achieving financial independence requires a shift in mindset, moving away from an employee mentality toward that of a business owner or investor",
+                        time: "00:54:40",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3280s"
+                    }
+                ]
+            },
+            {
+                id: "sec-20",
+                number: 20,
+                title: "Strategies for Success",
+                timestamp: "00:55:19",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3319s",
+                category: "business",
+                categoryLabel: "Business & Cash Flow",
+                bullets: [
+                    {
+                        text: "Key ingredients for success include increasing financial literacy, surrounding oneself with people who are more successful and share similar goals, and maintaining a clear mission statement",
+                        time: "00:55:19",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3319s"
+                    },
+                    {
+                        text: "A willingness to fail is essential, as the traditional education system often discourages failure, whereas real-world learning requires trial and error",
+                        time: "00:55:41",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3341s"
+                    },
+                    {
+                        text: "Choosing mentors and teachers who have achieved the desired level of success is critical, as one's peer group influences their perspective and capabilities",
+                        time: "00:56:17",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3377s"
+                    }
+                ]
+            },
+            {
+                id: "sec-21",
+                number: 21,
+                title: "Economic Perspectives and Market Outlook",
+                timestamp: "00:56:55",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3415s",
+                category: "macro",
+                categoryLabel: "Global Macro & Geopolitics",
+                bullets: [
+                    {
+                        text: "Policy decisions, such as the cancellation of the Keystone XL pipeline, can significantly impact energy costs and market dynamics, creating wealth for some while increasing financial burdens on the middle class",
+                        time: "00:57:06",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3426s"
+                    },
+                    {
+                        text: "There is a lack of trust in traditional financial institutions like Wall Street and banks, with a preference for direct control over assets and companies",
+                        time: "00:59:22",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3562s"
+                    },
+                    {
+                        text: "A major economic downturn is anticipated, driven by the depletion of pension funds and the historical inflation of assets through the printing of money",
+                        time: "00:58:46",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3526s"
+                    }
+                ]
+            },
+            {
+                id: "sec-22",
+                number: 22,
+                title: "Entrepreneurial Focus and Education",
+                timestamp: "01:00:29",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3629s",
+                category: "business",
+                categoryLabel: "Business & Cash Flow",
+                bullets: [
+                    {
+                        text: "Education is identified as a primary area for new business development",
+                        time: "01:00:42",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3642s"
+                    },
+                    {
+                        text: "The most essential skill for an entrepreneur is the ability to sell, followed by the ability to acquire assets like real estate with little to no money down",
+                        time: "01:02:28",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3748s"
+                    },
+                    {
+                        text: "Continuous self-study and surrounding oneself with financially successful, honest people are prioritized over traditional academic degrees",
+                        time: "01:02:08",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3728s"
+                    }
+                ]
+            },
+            {
+                id: "sec-23",
+                number: 23,
+                title: "Strategic Networking and Asset Management",
+                timestamp: "01:03:49",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3829s",
+                category: "investing",
+                categoryLabel: "Investing & Assets",
+                bullets: [
+                    {
+                        text: "Networking with high-level experts and mentors is a core strategy for gaining financial insight",
+                        time: "01:03:49",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3829s"
+                    },
+                    {
+                        text: "Wealth is maintained through ownership of tangible assets and businesses, specifically gold, silver, Bitcoin, and real estate",
+                        time: "01:01:18",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3678s"
+                    },
+                    {
+                        text: "Business operations are conducted with the support of top-tier attorneys and accountants to ensure legal and ethical compliance",
+                        time: "01:04:16",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3856s"
+                    }
+                ]
+            },
+            {
+                id: "sec-24",
+                number: 24,
+                title: "Geopolitical Outlook and Economic Preparation",
+                timestamp: "01:05:05",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3905s",
+                category: "macro",
+                categoryLabel: "Global Macro & Geopolitics",
+                bullets: [
+                    {
+                        text: "Global tensions between Russia, China, and United States are viewed as precursors to potential conflict, which is historically linked to periods of economic instability and currency devaluation",
+                        time: "01:05:05",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3905s"
+                    },
+                    {
+                        text: "The anticipation of war and the printing of money to fund it are cited as reasons to avoid holding cash and instead invest in hard assets",
+                        time: "01:05:36",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3936s"
+                    },
+                    {
+                        text: "Strategic movement of industries, such as semiconductor manufacturing relocating to Arizona, is noted as a factor that influences real estate and economic trends",
+                        time: "01:06:32",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3992s"
+                    }
+                ]
+            },
+            {
+                id: "sec-25",
+                number: 25,
+                title: "Perspectives on Global Markets",
+                timestamp: "01:07:46",
+                url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=4066s",
+                category: "macro",
+                categoryLabel: "Global Macro & Geopolitics",
+                bullets: [
+                    {
+                        text: "Emerging economies, including those in the BRICS alliance, are recognized for their potential, though there is an emphasis on the importance of adopting capitalist principles",
+                        time: "01:07:46",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=4066s"
+                    },
+                    {
+                        text: "The current global environment is described as a period requiring high sensory awareness and constant observation of financial and political shifts",
+                        time: "01:06:05",
+                        url: "https://www.youtube.com/watch?v=zHt5Mdr0QFk&t=3965s"
+                    }
+                ]
+            }
+        ];
+
+        // Quadrant interactive descriptions
+        const quadrantDetails = {
+            E: `<strong class="text-cyan-300">Employee (E):</strong> Conditioned by traditional schooling to seek good grades, work for a paycheck in fiat currency, pay taxes first, and place savings into standard stock markets and pension funds.`,
+            S: `<strong class="text-cyan-300">Self-Employed (S):</strong> Specialists and solo operators who work independently. Like Employees, they face higher tax burdens and rely directly on their own time and labor to generate income.`,
+            B: `<strong class="text-amber-300">Business Owner (B):</strong> Focuses on structuring deals, assembling management teams, and securing financing to build systems that generate ongoing cash flow without requiring constant personal oversight.`,
+            I: `<strong class="text-amber-300">Investor (I):</strong> Uses financial statements and debt strategically to acquire cash-flowing assets—such as real estate, gold, silver, Bitcoin, and businesses—while leveraging legal tax breaks.`
+        };
+
+        let activeCategory = 'all';
+        let isLargeText = false;
+
+        // Render Table of Contents (Desktop & Mobile)
+        function renderTOC() {
+            const sidebarToc = document.getElementById('sidebarToc');
+            const mobileToc = document.getElementById('mobileToc');
+
+            const tocHtml = episodeSections.map(sec => `
+                <a href="#${sec.id}" data-toc-id="${sec.id}" class="toc-link flex items-start justify-between gap-2 px-2.5 py-2 rounded-lg text-blue-200/80 hover:text-white hover:bg-blue-900/50 transition">
+                    <span class="truncate"><span class="text-amber-400/90 font-semibold mr-1.5">${sec.number}.</span>${sec.title}</span>
+                    <span class="text-[11px] font-mono text-cyan-400/80 shrink-0">${sec.timestamp}</span>
+                </a>
+            `).join('');
+
+            sidebarToc.innerHTML = tocHtml;
+            mobileToc.innerHTML = tocHtml;
+        }
+
+        // Render all sections
+        function renderSections(filteredList) {
+            const container = document.getElementById('sectionsContainer');
+            const emptyState = document.getElementById('emptyState');
+            const resultsCount = document.getElementById('resultsCount');
+
+            resultsCount.textContent = `Showing ${filteredList.length} of ${episodeSections.length} chapters`;
+
+            if (filteredList.length === 0) {
+                container.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            const textSizeClass = isLargeText ? 'text-base sm:text-lg leading-relaxed' : 'text-sm sm:text-base leading-relaxed';
+
+            container.innerHTML = filteredList.map(sec => `
+                <article id="${sec.id}" class="section-card scroll-mt-24 p-6 sm:p-7 rounded-2xl bg-[#071634]/85 hover:bg-[#081a3d]/95 border border-blue-400/20 hover:border-cyan-400/35 backdrop-blur-xl shadow-lg transition-all duration-200">
+                    <!-- Section Header -->
+                    <div class="flex flex-wrap items-start justify-between gap-3 pb-4 mb-5 border-b border-blue-400/15">
+                        <div class="space-y-1.5">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md bg-blue-500/20 border border-blue-400/25 text-cyan-300 text-xs font-bold">
+                                    Chapter ${sec.number}
+                                </span>
+                                <span class="px-2.5 py-0.5 rounded-md bg-slate-900/70 text-blue-200/80 text-xs font-medium">
+                                    ${sec.categoryLabel}
+                                </span>
+                            </div>
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-white tracking-tight">
+                                ${sec.title}
+                            </h3>
+                        </div>
+
+                        <!-- Main Section YouTube Timestamp Badge -->
+                        <a href="${sec.url}" target="_blank" rel="noopener noreferrer" title="Watch this section on YouTube" class="px-3.5 py-1.5 rounded-xl bg-amber-400/15 hover:bg-amber-400 text-amber-300 hover:text-slate-950 border border-amber-400/30 font-mono text-xs sm:text-sm font-semibold flex items-center gap-2 transition shrink-0">
+                            <i class="fa-brands fa-youtube"></i>
+                            <span>${sec.timestamp}</span>
+                        </a>
+                    </div>
+
+                    <!-- Bullet Takeaways List -->
+                    <ul class="space-y-4">
+                        ${sec.bullets.map(b => `
+                            <li class="flex items-start gap-3.5 group">
+                                <span class="mt-2 w-2 h-2 rounded-full bg-cyan-400 group-hover:bg-amber-400 shrink-0 transition"></span>
+                                <div class="flex-1 text-blue-50/95 ${textSizeClass}">
+                                    <span>${b.text}</span>
+                                    <a href="${b.url}" target="_blank" rel="noopener noreferrer" title="Jump to ${b.time} on YouTube" class="inline-flex items-center gap-1 ml-2 px-2 py-0.5 rounded-md bg-blue-950/90 hover:bg-cyan-500 text-cyan-300 hover:text-slate-950 border border-cyan-400/25 font-mono text-xs font-medium align-middle transition">
+                                        <i class="fa-solid fa-play text-[9px]"></i>
+                                        <span>${b.time}</span>
+                                    </a>
+                                </div>
+                            </li>
+                        `).join('')}
+                    </ul>
+                </article>
+            `).join('');
+        }
+
+        // Filter by category and search query
+        function filterContent() {
+            const query = document.getElementById('searchInput').value.trim().toLowerCase();
+            const clearBtn = document.getElementById('clearSearchBtn');
+
+            if (query.length > 0) {
+                clearBtn.classList.remove('hidden');
+            } else {
+                clearBtn.classList.add('hidden');
+            }
+
+            const filtered = episodeSections.filter(sec => {
+                const matchesCategory = activeCategory === 'all' || sec.category === activeCategory;
+                if (!matchesCategory) return false;
+
+                if (!query) return true;
+
+                const inTitle = sec.title.toLowerCase().includes(query);
+                const inCategory = sec.categoryLabel.toLowerCase().includes(query);
+                const inTimestamp = sec.timestamp.includes(query);
+                const inBullets = sec.bullets.some(b =>
+                    b.text.toLowerCase().includes(query) || b.time.includes(query)
+                );
+
+                return inTitle || inCategory || inTimestamp || inBullets;
+            });
+
+            renderSections(filtered);
+        }
+
+        // Set active category pill
+        function setCategory(cat) {
+            activeCategory = cat;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = 'cat-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-cyan-500 text-slate-950 shadow-sm transition cursor-pointer';
+                } else {
+                    btn.className = 'cat-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-blue-950/80 text-blue-200 hover:bg-blue-900 border border-blue-400/20 transition cursor-pointer';
+                }
+            });
+            filterContent();
+        }
+
+        function clearSearch() {
+            document.getElementById('searchInput').value = '';
+            filterContent();
+        }
+
+        function resetFilters() {
+            document.getElementById('searchInput').value = '';
+            setCategory('all');
+        }
+
+        // Interactive Cash Flow Quadrant selector
+        function selectQuadrant(letter) {
+            document.querySelectorAll('.quad-card').forEach(card => {
+                card.classList.remove('border-2', 'border-cyan-400', 'border-amber-400');
+                card.classList.add('border', 'border-blue-400/20');
+            });
+
+            const activeCard = document.getElementById(`quad-${letter}`);
+            activeCard.classList.remove('border', 'border-blue-400/20');
+            activeCard.classList.add('border-2', (letter === 'B' || letter === 'I') ? 'border-amber-400' : 'border-cyan-400');
+
+            document.getElementById('quadrantDetail').innerHTML = quadrantDetails[letter];
+        }
+
+        // Toggle readable font size (Standard / Large)
+        function toggleFontSize() {
+            isLargeText = !isLargeText;
+            const label = document.getElementById('fontSizeLabel');
+            label.textContent = isLargeText ? 'Large Text' : 'Standard Text';
+            filterContent();
+            showToast(isLargeText ? 'Switched to Large comfortable reading text' : 'Switched to Standard text size');
+        }
+
+        // Copy structured notes to clipboard using execCommand fallback for iframe compatibility
+        function copyNotesToClipboard() {
+            let formattedText = `1 Hour with Robert Kiyosaki (Rich Dad Poor Dad) on Billionaire Mindset | The 1% Club Show | Ep 6\nSource: https://www.youtube.com/watch?v=zHt5Mdr0QFk\n\n`;
+
+            episodeSections.forEach(sec => {
+                formattedText += `## ${sec.title} (${sec.timestamp})\n`;
+                sec.bullets.forEach(b => {
+                    formattedText += `- ${b.text} (${b.time})\n`;
+                });
+                formattedText += `\n`;
+            });
+
+            const textarea = document.createElement('textarea');
+            textarea.value = formattedText;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+
+            try {
+                document.execCommand('copy');
+                showToast('Full episode notes copied to clipboard!');
+            } catch (err) {
+                showToast('Unable to copy notes automatically.');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // Custom Toast Message Box
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('toastNotification');
+            const toastMsg = document.getElementById('toastMessage');
+            toastMsg.textContent = msg;
+
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 2800);
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Reading Progress Bar, Floating Button & Active TOC Highlighting
+        function handleScroll() {
+            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+            document.getElementById('readingProgress').style.width = scrolled + '%';
+
+            // Floating Back-to-Top button visibility
+            const topBtn = document.getElementById('floatingTopBtn');
+            if (winScroll > 450) {
+                topBtn.classList.remove('opacity-0', 'pointer-events-none');
+                topBtn.classList.add('opacity-100');
+            } else {
+                topBtn.classList.add('opacity-0', 'pointer-events-none');
+                topBtn.classList.remove('opacity-100');
+            }
+
+            // Highlight active section in Sidebar TOC
+            const cards = document.querySelectorAll('.section-card');
+            let currentId = '';
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                if (rect.top <= 160) {
+                    currentId = card.id;
+                }
+            });
+
+            document.querySelectorAll('#sidebarToc .toc-link').forEach(link => {
+                if (link.dataset.tocId === currentId) {
+                    link.classList.add('bg-blue-800/70', 'text-white', 'font-semibold', 'border-l-2', 'border-amber-400');
+                    link.classList.remove('text-blue-200/80');
+                } else {
+                    link.classList.remove('bg-blue-800/70', 'text-white', 'font-semibold', 'border-l-2', 'border-amber-400');
+                    link.classList.add('text-blue-200/80');
+                }
+            });
+        }
+
+        // Initialize on load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderTOC();
+            renderSections(episodeSections);
+            window.addEventListener('scroll', handleScroll, { passive: true });
+        });
+    </script>
+</body>
+</html>
